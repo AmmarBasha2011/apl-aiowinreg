@@ -1,0 +1,20 @@
+{
+  "name": "aiowinreg",
+  "package": "aiowinreg",
+  "version": "1.0.0",
+  "title": "مكتبة aiowinreg — مكتبة aiowinreg للغة APL للغة APL",
+  "description": "مكتبة aiowinreg للغة APL. كلمات عربية للغة APL تلف حزمة aiowinreg.",
+  "entry": "aiowinreg_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiowinreg"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiowinreg"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiowinreg"
+}
