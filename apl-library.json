@@ -2,7 +2,7 @@
   "name": "aiowinreg",
   "package": "aiowinreg",
   "version": "1.0.0",
-  "title": "مكتبة aiowinreg — مكتبة aiowinreg للغة APL للغة APL",
+  "title": "مكتبة aiowinreg للغة APL",
   "description": "مكتبة aiowinreg للغة APL. كلمات عربية للغة APL تلف حزمة aiowinreg.",
   "entry": "aiowinreg_funcs.py",
   "license": "PSF-2.0",
